@@ -1,0 +1,843 @@
+# PixelPerch translations: العربية (Arabic) (ar)
+# Arabic translations are written in Modern Standard Arabic; product and platform names stay unchanged.
+# English key, one TAB, Arabic translation. Keep every placeholder such as {} unchanged.
++{} background	+{} background
++{} more	+{} more
+0 min	0 د
+1 event	حدث واحد
+1 year	سنة واحدة
+2 weeks	أسبوعان
+2 years	سنتان
+3 months	3 أشهر
+7 days	7 أيام
+A note before events	تذكير قبل الأحداث
+A thin strip at the end of the dock	شريط رفيع في نهاية شريط المهام
+AI	الذكاء الاصطناعي
+AI apps on this PC, a website, or any program	AI apps on this PC, a website, or any program
+About this PC	حول هذا الكمبيوتر
+Accent colour	لون التمييز
+Accessibility	إمكانية الوصول
+Account settings	إعدادات الحساب
+Activation	التنشيط
+Add a reminder, e.g. Meeting 15:30	Add a reminder, e.g. Meeting 15:30
+Add a task, e.g. Pay rent friday	Add a task, e.g. Pay rent friday
+Add a time, like 6pm or tomorrow	Add a time, like 6pm or tomorrow
+Add your own	إضافة عنصر خاص
+Airplane mode	وضع الطيران
+All	الكل
+All apps	كل التطبيقات
+All day	طوال اليوم
+Allow it in Windows Settings › Privacy & security › Notifications	Allow it in Windows Settings › Privacy & security › Notifications
+Alt+Space	Alt+Space
+Alt+Tab shows	Alt+Tab shows
+Alt+`	Alt+`
+Always	دائماً
+Always show clock in fullscreen	إظهار الساعة دائماً في وضع ملء الشاشة
+Animation speed	سرعة الحركة
+Anime	Anime
+App	تطبيق
+Appearance	المظهر
+Apps	التطبيقات
+Apps listed in the Task Manager tab	Apps listed in the Task Manager tab
+Apps not kept	Apps not kept
+Apps on each screen	Apps on each screen
+Apps show up here once they play something.	Apps show up here once they play something.
+Apps, Windows settings and your files, by name	Apps, Windows settings and your files, by name
+Area	المنطقة
+Assistants	المساعدون
+Auto	تلقائي
+Auto-hide	إخفاء تلقائي
+Automatic	آلي
+Back	رجوع
+Background	الخلفية
+Backup	نسخة احتياطية
+Battery on the dock	البطارية في شريط المهام
+Battery opens	Battery opens
+Behaviour	السلوك
+Black	أسود
+Bluetooth	Bluetooth
+Bluetooth and devices	Bluetooth والأجهزة
+Bluetooth devices	Bluetooth devices
+Bluetooth devices disconnecting	Bluetooth devices disconnecting
+Bluetooth is off	Bluetooth is off
+Bottom	أسفل
+Brightness	السطوع
+Brightness can't be changed on this screen	Brightness can't be changed on this screen
+Built-in screen	الشاشة المدمجة
+Busy	مشغول
+CPU	CPU
+Calendar	التقويم
+Calm	Calm
+Camera	الكاميرا
+Can't be read	Can't be read
+Cancel	إلغاء
+Caps Lock	Caps Lock
+Cast	Cast
+Centred	Centred
+Change	تغيير
+Changing…	Changing…
+Check for updates	التحقق من وجود تحديثات
+Checking the link…	Checking the link…
+Choose files	اختيار الملفات
+City	المدينة
+Clear	مسح
+Clear all	مسح الكل
+Clear all?	Clear all?
+Clear sky	Clear sky
+Clear unpinned?	Clear unpinned?
+Clear?	Clear?
+Click	انقر
+Click here to give it a star on GitHub	Click here to give it a star on GitHub
+Click here to rate it in the Microsoft Store	Click here to rate it in the Microsoft Store
+Click one to show or hide it in the AI tab	Click one to show or hide it in the AI tab
+Click to add	Click to add
+Clicking an item also pastes it where you were typing	Clicking an item also pastes it where you were typing
+Clipboard	الحافظة
+Clipboard history	سجل الحافظة
+Clipboard history, screenshots and wallpapers	Clipboard history, screenshots and wallpapers
+Clipboard settings	Clipboard settings
+Clock	الساعة
+Clock on the dock	Clock on the dock
+Clock size	Clock size
+Clock while music plays	Clock while music plays
+Close	إغلاق
+Close after leaving	Close after leaving
+Close all windows	إغلاق كل النوافذ
+Close window	Close window
+Closed corners	Closed corners
+Closed height	Closed height
+Closed width	Closed width
+Closing…	Closing…
+Cloud storage	التخزين السحابي
+Cloudy	Cloudy
+Color filters	Color filters
+Colors	الألوان
+Colours of the island	Colours of the island
+Compact status icons	Compact status icons
+Connect	اتصال
+Connected	متصل
+Connected, secured	Connected, secured
+Convert	تحويل
+Convert files	تحويل الملفات
+Converted	Converted
+Copied, and kept in the Tools tab	Copied, and kept in the Tools tab
+Copy	نسخ
+Copy screenshots	Copy screenshots
+Copy text, links, pictures or files and they show up here	Copy text, links, pictures or files and they show up here
+Copy the ICS link, then press Paste link.	Copy the ICS link, then press Paste link.
+Copy the link, then press Paste link.	Copy the link, then press Paste link.
+Copy “Secret address in iCal format”, then press Paste link.	Copy “Secret address in iCal format”, then press Paste link.
+Couldn't be opened	Couldn't be opened
+Couldn't keep a copy of your own wallpaper, so nothing was changed	Couldn't keep a copy of your own wallpaper, so nothing was changed
+Couldn't save the picture	Couldn't save the picture
+Couldn't save the picture: {}	Couldn't save the picture: {}
+Counts an app's new notifications on its icon	Counts an app's new notifications on its icon
+Ctrl+Print Screen	Ctrl+Print Screen
+Ctrl+Shift+S	Ctrl+Shift+S
+Ctrl+Shift+Space	Ctrl+Shift+Space
+Ctrl+Space	Ctrl+Space
+Cut	قص
+DISK	DISK
+Daily	يومياً
+Data & about	البيانات وحول البرنامج
+Data folder	مجلد البيانات
+Data usage	استخدام البيانات
+Date and time	التاريخ والوقت
+Date on the island's clock	Date on the island's clock
+Day and month	Day and month
+Default apps	التطبيقات الافتراضية
+Delete it?	هل تريد حذفه؟
+Delete settings and history too	Delete settings and history too
+Desktop PCs only	Desktop PCs only
+Device Manager	إدارة الأجهزة
+Disconnect	قطع الاتصال
+Disconnected	غير متصل
+Disk Management	Disk Management
+Display	الشاشة
+Do not disturb	عدم الإزعاج
+Do you like PixelPerch?	Do you like PixelPerch?
+Down and up beside the icon, every second	للأسفل والأعلى بجانب الأيقونة كل ثانية
+Drag all	Drag all
+Drag over an area, or click a window  ·  Enter takes everything  ·  Esc	Drag over an area, or click a window  ·  Enter takes everything  ·  Esc
+Drive {}	محرك الأقراص {}
+Drives	محركات الأقراص
+Drizzle	Drizzle
+Drop files here	أفلت الملفات هنا
+Drop pictures, videos or documents here	Drop pictures, videos or documents here
+Duplicate	إنشاء نسخة
+Dynamic Island and dock	Dynamic Island and dock
+Empty Recycle Bin	Empty Recycle Bin
+Empty pill	Empty pill
+End	End
+End task	إنهاء المهمة
+Energy saver	موفر الطاقة
+Enter opens  ·  Ctrl+Enter shows the folder  ·  Esc closes	Enter opens  ·  Ctrl+Enter shows the folder  ·  Esc closes
+Environment variables	Environment variables
+Events from the calendars you use	Events from the calendars you use
+Every screen	Every screen
+Everything that changed in each version	Everything that changed in each version
+Export	تصدير
+Extend	Extend
+Fetched from LRCLIB using only the song title and artist	Fetched from LRCLIB using only the song title and artist
+File shelf	رف الملفات
+Files	الملفات
+Find an app	البحث عن تطبيق
+Find “Calendar Subscription URL” (or a project's “Project calendar feed”).	Find “Calendar Subscription URL” (or a project's “Project calendar feed”).
+Fit	ملائم
+Fitted to its apps, or along the whole edge like Windows' taskbar	Fitted to its apps, or along the whole edge like Windows' taskbar
+Floating	عائم
+Floating shape only	Floating shape only
+Fog	Fog
+Folder	مجلد
+Folder with 1 item	Folder with 1 item
+Folder with 10,000 items or more	Folder with 10,000 items or more
+Folder with {} items	Folder with {} items
+Follow mouse	Follow mouse
+Fonts	الخطوط
+For the weather in the Widgets tab	For the weather in the Widgets tab
+Force end	إنهاء بالقوة
+Forest	Forest
+Found 1 event in {} ✓	Found 1 event in {} ✓
+Found {} events in {} ✓	Found {} events in {} ✓
+Frequent	Frequent
+From the section you switch "Daily" on for in the Wallpapers tab	From the section you switch "Daily" on for in the Wallpapers tab
+From the top	From the top
+Full over maximised windows	Full over maximised windows
+Full width	Full width
+GPU	GPU
+Game Mode	Game Mode
+Games and videos get the whole screen	Games and videos get the whole screen
+Gap from edge	Gap from edge
+Gap from top	Gap from top
+General	عام
+Get LibreOffice	الحصول على LibreOffice
+Getting today's pictures…	Getting today's pictures…
+Ghibli	Ghibli
+GitHub couldn't be asked	GitHub couldn't be asked
+Glass	زجاجي
+Good afternoon, {}	Good afternoon, {}
+Good evening, {}	Good evening, {}
+Good morning, {}	Good morning, {}
+Google Calendar, Outlook or Todoist, by their secret link	Google Calendar, Outlook or Todoist, by their secret link
+Graphite	رمادي داكن
+Group Policy	Group Policy
+Hang from the edge like the notch, or float above it	Hang from the edge like the notch, or float above it
+Hanging	Hanging
+Hanging joins the top edge like a laptop notch	Hanging joins the top edge like a laptop notch
+Heavy rain	Heavy rain
+Hibernate	Hibernate
+Hidden	مخفي
+Hidden (password). Click to copy it again.	Hidden (password). Click to copy it again.
+Hidden on screen and encrypted for your Windows account	Hidden on screen and encrypted for your Windows account
+Hide in fullscreen	إخفاء في وضع ملء الشاشة
+Hide the dock	Hide the dock
+Hides Windows' taskbar while on. Right-click the dock for Show Windows taskbar.	Hides Windows' taskbar while on. Right-click the dock for Show Windows taskbar.
+Hold it down and drag	Hold it down and drag
+Hover	مرّر المؤشر
+How fast the dock moves	How fast the dock moves
+How large the app icons are	How large the app icons are
+How long the pointer rests before it opens	How long the pointer rests before it opens
+How long volume, caps lock… popups stay	How long volume, caps lock… popups stay
+How quickly the island opens and closes	How quickly the island opens and closes
+How thick the dock is	How thick the dock is
+How thick the line is over maximised windows	How thick the line is over maximised windows
+IME mode	IME mode
+Icon size	حجم الأيقونة
+Icon zoom	Icon zoom
+Icons by the clock	Icons by the clock
+Icons grow under the pointer	Icons grow under the pointer
+Icons on a side dock	Icons on a side dock
+Images	الصور
+In Explorer and on the desktop; arrow keys go on, Space or Esc closes	In Explorer and on the desktop; arrow keys go on, Space or Esc closes
+In {} days	In {} days
+Install	تثبيت
+Install and restart	Install and restart
+Install update	تثبيت التحديث
+Installed apps	التطبيقات المثبتة
+Installing. Windows asks for your permission for notifications…	Installing. Windows asks for your permission for notifications…
+Installing…	Installing…
+Into Word it needs Office or LibreOffice	Into Word it needs Office or LibreOffice
+Into another format	Into another format
+Island	الجزيرة
+Island in the music's colour	Island in the music's colour
+It couldn't be put in that folder: {}	It couldn't be put in that folder: {}
+It couldn't be saved	It couldn't be saved
+It couldn't be started: {}	It couldn't be started: {}
+It is in the AI tab already.	It is in the AI tab already.
+It is in {}	It is in {}
+It opens PixelPerch's Start, and Win+S its Search, where chosen above	It opens PixelPerch's Start, and Win+S its Search, where chosen above
+It starts with Windows, for this account only.	It starts with Windows, for this account only.
+It stays on your PC. Off in Settings, Tabs.	It stays on your PC. Off in Settings, Tabs.
+Items to keep	Items to keep
+Its icon and percentage	Its icon and percentage
+Its level; a click opens the volume, the wheel over it turns it	Its level; a click opens the volume, the wheel over it turns it
+Its settings and history are gone too.	Its settings and history are gone too.
+Its settings are kept for the next time.	Its settings are kept for the next time.
+Keep closed-island lyrics visible instead of shrinking to a thin line	إبقاء كلمات الأغنية ظاهرة في الجزيرة المغلقة بدلاً من تصغيرها إلى خط رفيع
+Keep on the shelf	Keep on the shelf
+Keep password copies	Keep password copies
+Keep pill	Keep pill
+Keep room for the island	Keep room for the island
+Keep screen time	Keep screen time
+Keep what you copy	Keep what you copy
+Keeps the clock pill visible even when a fullscreen app is open	Keeps the clock pill visible even when a fullscreen app is open
+Kept in the Tools tab	Kept in the Tools tab
+Keyboard language	Keyboard language
+Language	اللغة
+Language and region	Language and region
+Last: {}	Last: {}
+Last: {} · {}	Last: {} · {}
+Left	يسار
+Length	الطول
+Less space between the status icons, without smaller icons	Less space between the status icons, without smaller icons
+LibreOffice couldn't convert that file	LibreOffice couldn't convert that file
+LibreOffice isn't there any more	LibreOffice isn't there any more
+LibreOffice took too long	LibreOffice took too long
+Light	فاتح
+Light under the pointer	Light under the pointer
+Line on Show desktop	Line on Show desktop
+Links	Links
+Live captions	Live captions
+Loading controls…	جارٍ تحميل عناصر التحكم…
+Local Security Policy	Local Security Policy
+Local account	Local account
+Location	الموقع
+Lock	قفل
+Lock screen	Lock screen
+Look for updates	البحث عن تحديثات
+Looking for apps on this PC…	Looking for apps on this PC…
+Looking outside…	Looking outside…
+Looking…	Looking…
+Looking… Windows may ask for your location first	Looking… Windows may ask for your location first
+Lower shows more of what is behind the island and the dock	Lower shows more of what is behind the island and the dock
+Lyrics and colours while something plays	Lyrics and colours while something plays
+Lyrics on closed island	Lyrics on closed island
+Magnifier	Magnifier
+Main screen	الشاشة الرئيسية
+Make it…	Make it…
+Make them… (one PDF for all)	Make them… (one PDF for all)
+Maximised and snapped windows stop below it	Maximised and snapped windows stop below it
+Measuring…	Measuring…
+Memory	الذاكرة
+Microphone	الميكروفون
+Microphone in use	Microphone in use
+Microphone is muted	Microphone is muted
+Microphone mute	Microphone mute
+Microphone on the dock	Microphone on the dock
+Microsoft account	Microsoft account
+Middle-click closes an app	Middle-click closes an app
+Minimal	Minimal
+Mirror Windows notifications in the island	Mirror Windows notifications in the island
+Mobile hotspot	Mobile hotspot
+Mobile hotspot isn't available on this connection	Mobile hotspot isn't available on this connection
+Mono	Mono
+Mono audio	Mono audio
+Month	الشهر
+More Bluetooth settings	More Bluetooth settings
+More Wi-Fi settings	More Wi-Fi settings
+More accessibility settings	More accessibility settings
+More apps	المزيد من التطبيقات
+More display settings	More display settings
+More files	More files
+Mostly clear	Mostly clear
+Mouse	الفأرة
+Move	نقل
+Move to front	Move to front
+Multitasking	Multitasking
+Music	الموسيقى
+Muted	مكتوم
+Muted apps	Muted apps
+My Microsoft account	My Microsoft account
+NET	NET
+NPU	NPU
+Narrator	Narrator
+Nature	Nature
+Nearby sharing	Nearby sharing
+Needs Office or LibreOffice (free)	Needs Office or LibreOffice (free)
+Needs a password: opening Windows' Wi-Fi list	Needs a password: opening Windows' Wi-Fi list
+Network and internet	الشبكة والإنترنت
+Network connections	Network connections
+Network on the dock	Network on the dock
+Network speed always shown	Network speed always shown
+Never	أبداً
+New note	ملاحظة جديدة
+New notifications drop down from the island	New notifications drop down from the island
+New notifications from your apps show up here	New notifications from your apps show up here
+New wallpaper every day	New wallpaper every day
+Next to the original, which is unchanged	Next to the original, which is unchanged
+Next: {}	Next: {}
+Night light	الإضاءة الليلية
+Night light can't be changed on this Windows build	Night light can't be changed on this Windows build
+No AI apps found on this PC.	No AI apps found on this PC.
+No Wi-Fi adapter	No Wi-Fi adapter
+No app has an icon there now.	No app has an icon there now.
+No app is playing sound	No app is playing sound
+No app matches	No app matches
+No lyrics for this track	No lyrics for this track
+No matches	لا توجد نتائج مطابقة
+No more fit	No more fit
+No networks found	No networks found
+No output device	No output device
+No paired devices	No paired devices
+No place by that name	No place by that name
+No screenshot	No screenshot
+No sound device	No sound device
+No wireless displays found	No wireless displays found
+None. Use the bell-off button on a notification to mute its app.	None. Use the bell-off button on a notification to mute its app.
+None. Use the button on a clipboard item to skip its app.	None. Use the button on a clipboard item to skip its app.
+Normal	عادي
+Not adjustable on this screen	Not adjustable on this screen
+Not all converted	Not all converted
+Not available	غير متاح
+Not connected	غير متصل
+Not converted	Not converted
+Not converted: {}	Not converted: {}
+Not converted: {} and {} more	Not converted: {} and {} more
+Not read yet	Not read yet
+Not saved. PixelPerch can't write to its folder: {}	Not saved. PixelPerch can't write to its folder: {}
+Not saved. There is a mistake in config.toml.	Not saved. There is a mistake in config.toml.
+Not set up	Not set up
+Not supported on this Windows build	Not supported on this Windows build
+Not there now	Not there now
+Notch	نتوء
+Notes	الملاحظات
+Nothing came out of that file	Nothing came out of that file
+Nothing copied yet	Nothing copied yet
+Nothing counted here yet	Nothing counted here yet
+Nothing on this day	Nothing on this day
+Nothing playing	Nothing playing
+Nothing to do	Nothing to do
+Notification access is off	Notification access is off
+Notifications	الإشعارات
+Notifications aren't set up: {}. You can do it later in the Notifications tab.	Notifications aren't set up: {}. You can do it later in the Notifications tab.
+Notifications couldn't be set up: {}	Notifications couldn't be set up: {}
+Notifications in the island	Notifications in the island
+Notifications need your permission	Notifications need your permission
+Notifications: not set up yet: see the Notifications tab	Notifications: not set up yet: see the Notifications tab
+Notifications: set up	Notifications: set up
+Ocean	Ocean
+Of the words in the island, the dock and Settings	Of the words in the island, the dock and Settings
+Off	إيقاف
+Off: it opens a new window, as on Windows' taskbar	Off: it opens a new window, as on Windows' taskbar
+Off: nothing is counted. It never leaves your PC.	Off: nothing is counted. It never leaves your PC.
+Off: the Windows key still opens Start	Off: the Windows key still opens Start
+Office couldn't be started	Office couldn't be started
+Office couldn't convert that file	Office couldn't convert that file
+Office took too long	Office took too long
+Older days go at the next start or the next day	Older days go at the next start or the next day
+On	تشغيل
+On GitHub, every hour; they are installed when you say so	On GitHub, every hour; they are installed when you say so
+On the closed island, between the cover and the bars	On the closed island, between the cover and the bars
+On the island, 10 minutes before each one starts	On the island, 10 minutes before each one starts
+On the left, under “Settings for my calendars”, pick a calendar.	On the left, under “Settings for my calendars”, pick a calendar.
+One moment	One moment
+Only icons on the buttons	Only icons on the buttons
+Only open apps	Only open apps
+Only read: PixelPerch never changes your calendar.	Only read: PixelPerch never changes your calendar.
+Only that screen's	Only that screen's
+Opacity	العتامة
+Open	فتح
+Open Google Calendar's settings with the button below.	Open Google Calendar's settings with the button below.
+Open Outlook's shared calendar settings with the button below.	Open Outlook's shared calendar settings with the button below.
+Open PixelPerch when you sign in	Open PixelPerch when you sign in
+Open Todoist's integration settings with the button below.	Open Todoist's integration settings with the button below.
+Open after hovering	Open after hovering
+Open config file	Open config file
+Open corners	Open corners
+Open data folder	فتح مجلد البيانات
+Open height	Open height
+Open island	Open island
+Open island key	Open island key
+Open network	Open network
+Open width	Open width
+Open {}	Open {}
+Opens or closes the island from any app	Opens or closes the island from any app
+Opens the Search tab from any app	Opens the Search tab from any app
+Opens with a click; drop files on it to delete them	Opens with a click; drop files on it to delete them
+Or copy a website's link or a program's path, then press Paste link.	Or copy a website's link or a program's path, then press Paste link.
+Other screen	الشاشة الأخرى
+Over maximised windows	فوق النوافذ المكبرة
+PC screen only	PC screen only
+Paired	Paired
+Partly cloudy	Partly cloudy
+Paste	لصق
+Paste link	Paste link
+Paste on click	Paste on click
+Pause notch	إيقاف النتوء مؤقتاً
+Paused	متوقف مؤقتاً
+Permission wasn't given	Permission wasn't given
+Photos	الصور
+Pick an area or a window, from any app	Pick an area or a window, from any app
+Pin lyrics	Pin lyrics
+Pin lyrics over maximised windows	Pin lyrics over maximised windows
+Pin to Start	Pin to Start
+Pin to taskbar	Pin to taskbar
+Pinned	Pinned
+Pinned items are always kept	Pinned items are always kept
+PixelPerch Settings	إعدادات PixelPerch
+PixelPerch Setup	إعداد PixelPerch
+PixelPerch is removed	PixelPerch is removed
+PixelPerch is running	PixelPerch is running
+PixelPerch is still in use: {}	PixelPerch is still in use: {}
+PixelPerch is still running and couldn't be closed: {}	PixelPerch is still running and couldn't be closed: {}
+PixelPerch isn't in that folder any more	PixelPerch isn't in that folder any more
+PixelPerch needs Windows 11, or Windows 10 version 2004 or later.	PixelPerch needs Windows 11, or Windows 10 version 2004 or later.
+PixelPerch's controls on the island, or Windows' quick settings	PixelPerch's controls on the island, or Windows' quick settings
+PixelPerch's own dock	PixelPerch's own dock
+PixelPerch's own has live windows gliding past, the chosen one large	PixelPerch's own has live windows gliding past, the chosen one large
+PixelPerch's own has your pins, all apps, your account and power	PixelPerch's own has your pins, all apps, your account and power
+PixelPerch's own keeps its history apart from the island's	PixelPerch's own keeps its history apart from the island's
+Player doesn't report progress	Player doesn't report progress
+Player to follow	Player to follow
+Point at the closed island, or click it	Point at the closed island, or click it
+Pop up when Windows' banners are off	Pop up when Windows' banners are off
+Popup time	Popup time
+Popups	النوافذ المنبثقة
+Power and battery	الطاقة والبطارية
+Power plans	Power plans
+Press Enter to save	Press Enter to save
+Preview files with Space	معاينة الملفات بزر المسافة
+Printers and scanners	Printers and scanners
+Privacy and security	Privacy and security
+Programs and Features	Programs and Features
+Project	Project
+Project page	Project page
+Push the pointer against the edge to bring the dock back	Push the pointer against the edge to bring the dock back
+Quick	Quick
+Quick Controls	Quick Controls
+Quick settings	Quick settings
+Quick settings button	Quick settings button
+Quit	إنهاء
+RAM	ذاكرة RAM
+Rain	Rain
+Ready to paste; each one is saved in your Screenshots folder too	Ready to paste; each one is saved in your Screenshots folder too
+Recent	الأخيرة
+Recently added	Recently added
+Recovery	Recovery
+Recycle Bin	سلة المحذوفات
+Reminder	Reminder
+Remote Desktop	Remote Desktop
+Remove	إزالة
+Remove PixelPerch	Remove PixelPerch
+Remove PixelPerch from this PC?	Remove PixelPerch from this PC?
+Removing. Windows may ask for your permission…	Removing. Windows may ask for your permission…
+Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.
+Restart	إعادة التشغيل
+Restore	استعادة
+Restore and restart	Restore and restart
+Right	يمين
+Right-click an app to pin it here	Right-click an app to pin it here
+Rose	Rose
+Run as administrator	Run as administrator
+Same as Windows	Same as Windows
+Same as before	Same as before
+Saved as {}	Saved as {}
+Saved just now	Saved just now
+Saved {} ago	Saved {} ago
+Saved. Anyone who has the file can read the notes in it.	Saved. Anyone who has the file can read the notes in it.
+Say Yes when Windows asks	Say Yes when Windows asks
+Screen	الشاشة
+Screen time	وقت الشاشة
+Screen {}	Screen {}
+Screens	الشاشات
+Screenshot	لقطة شاشة
+Screenshot key	Screenshot key
+Screenshot taken	Screenshot taken
+Scroll over the dock to turn the volume	Scroll over the dock to turn the volume
+Search	بحث
+Search key	Search key
+Search on the dock	Search on the dock
+Search opens	Search opens
+Search the web for “{}”	Search the web for “{}”
+Second screen only	Second screen only
+Secured	Secured
+Select all	Select all
+Set up	Set up
+Setting up	Setting up
+Settings	الإعدادات
+Settings and clipboard history live here	Settings and clipboard history live here
+Settings error	Settings error
+Settings, notes, tasks and reminders in one file	Settings, notes, tasks and reminders in one file
+Shape	الشكل
+Show Windows taskbar	Show Windows taskbar
+Show Windows' taskbar	Show Windows' taskbar
+Show desktop	إظهار سطح المكتب
+Show hidden icons	Show hidden icons
+Show in folder	Show in folder
+Show it	Show it
+Show notch	Show notch
+Show notifications	إظهار الإشعارات
+Show the current line on the closed island while playing	Show the current line on the closed island while playing
+Show tray icon	Show tray icon
+Showers	Showers
+Shown beside the time; Windows means your short date	Shown beside the time; Windows means your short date
+Shown when you have more than one; a click switches	Shown when you have more than one; a click switches
+Shows when it's muted or in use; a click opens its settings	Shows when it's muted or in use; a click opens its settings
+Shrink to a thin line so it never covers tabs	Shrink to a thin line so it never covers tabs
+Shut down	إيقاف التشغيل
+Side	الجانب
+Sign out	Sign out
+Sign-in options	Sign-in options
+Size	الحجم
+Sleep	السكون
+Snow	Snow
+Solid when closed	Solid when closed
+Some files are still in use: {}	Some files are still in use: {}
+Song title on the closed island	Song title on the closed island
+Sound	الصوت
+Sound devices	Sound devices
+Sound on the dock	Sound on the dock
+Sound output	Sound output
+Space	Space
+Space between an island dock and the screen edge	Space between an island dock and the screen edge
+Speakers	Speakers
+Start	ابدأ
+Start at the top and add below, or centred along the side	Start at the top and add below, or centred along the side
+Start button	Start button
+Start on the dock	Start on the dock
+Start opens	Start opens
+Start settings	Start settings
+Start with Windows	التشغيل مع Windows
+Startup apps	Startup apps
+Startup, updates and where the island shows	Startup, updates and where the island shows
+Stay visible on notifications	Stay visible on notifications
+Sticky keys	Sticky keys
+Sticky keys aren't available	Sticky keys aren't available
+Stopped; the rest wasn't converted	Stopped; the rest wasn't converted
+Storage	التخزين
+Sunset	Sunset
+Support PixelPerch	Support PixelPerch
+Synced lyrics	Synced lyrics
+System properties	System properties
+Tabs	علامات التبويب
+Task Manager	إدارة المهام
+Task Manager order	Task Manager order
+Task Manager rows	Task Manager rows
+Taskbar	شريط المهام
+Taskbar settings	Taskbar settings
+Tasks	المهام
+Temperature	درجة الحرارة
+Text	النص
+Text size	حجم النص
+That PDF can't be read	That PDF can't be read
+That calendar is here already.	That calendar is here already.
+That device can only be connected from Windows' Bluetooth settings	That device can only be connected from Windows' Bluetooth settings
+That didn't work	That didn't work
+That file can't be read	That file can't be read
+That file has a password	That file has a password
+That file has no name	That file has no name
+That folder can't be written to	That folder can't be written to
+That isn't a calendar link: copy the link first, then press Paste link.	That isn't a calendar link: copy the link first, then press Paste link.
+That kind of file can't be converted	That kind of file can't be converted
+That link gives a web page, not a calendar: copy the secret (iCal) address.	That link gives a web page, not a calendar: copy the secret (iCal) address.
+That picture couldn't be written	That picture couldn't be written
+That time is over	That time is over
+The AI apps on this PC are all in the AI tab.	The AI apps on this PC are all in the AI tab.
+The AI tab is full: hide one to add another.	The AI tab is full: hide one to add another.
+The Windows logo in your accent colour, or in Windows' blue	The Windows logo in your accent colour, or in Windows' blue
+The backup couldn't be restored. Nothing was changed.	The backup couldn't be restored. Nothing was changed.
+The backup couldn't be saved.	The backup couldn't be saved.
+The button beside Start	The button beside Start
+The clipboard has no link or program path.	The clipboard has no link or program path.
+The closed island stays a thin line; hover it to see the music	The closed island stays a thin line; hover it to see the music
+The dock sits in the middle of this edge	The dock sits in the middle of this edge
+The last ones show here	The last ones show here
+The light square behind the icon you point at	The light square behind the icon you point at
+The link didn't answer: check the internet connection, or copy it again.	The link didn't answer: check the internet connection, or copy it again.
+The notch already shows the time when nothing is playing	The notch already shows the time when nothing is playing
+The one playing	The one playing
+The picture service didn't answer	The picture service didn't answer
+The shelf is full	The shelf is full
+The update couldn't be put in place. Nothing has changed.	The update couldn't be put in place. Nothing has changed.
+The update is being fetched again	The update is being fetched again
+The weather service didn't answer	The weather service didn't answer
+The window couldn't be opened.	The window couldn't be opened.
+Their copies stay out of the history	Their copies stay out of the history
+Theme	السمة
+Theme, shape and size of the island	Theme, shape and size of the island
+Themes	السمات
+Themes without an accent of their own use it, and follow when it changes	Themes without an accent of their own use it, and follow when it changes
+Then go to another folder or app and drag them out again	Then go to another folder or app and drag them out again
+There is no room for the pictures	There is no room for the pictures
+There is no room to work in	There is no room to work in
+There is no update	There is no update
+There is no wallpaper of your own to go back to	There is no wallpaper of your own to go back to
+These never pop up	These never pop up
+Thin line	Thin line
+Thin line thickness	Thin line thickness
+Thin line while music plays	Thin line while music plays
+This file can't be made into that format	This file can't be made into that format
+This file can't be read: {}	This file can't be read: {}
+This file couldn't be converted	This file couldn't be converted
+This file isn't whole ({} names)	This file isn't whole ({} names)
+This is PixelPerch {}	This is PixelPerch {}
+This is no PixelPerch backup, or it is damaged.	This is no PixelPerch backup, or it is damaged.
+This is the newest	This is the newest
+This needs Microsoft Office or LibreOffice	This needs Microsoft Office or LibreOffice
+This replaces your settings, notes, tasks and reminders.	This replaces your settings, notes, tasks and reminders.
+Thunderstorm	Thunderstorm
+Ticked ones stay on the dock, the others go under ^	Ticked ones stay on the dock, the others go under ^
+Time's up	انتهى الوقت
+Timer	المؤقت
+To drag out again anywhere	To drag out again anywhere
+To {}  ·  {}%	To {}  ·  {}%
+Today	اليوم
+Today {} to {}	Today {} to {}
+Today's	Today's
+Todo	Todo
+Tomorrow	غداً
+Tools	الأدوات
+Top	أعلى
+Touchpad	Touchpad
+Town or city	Town or city
+Tray icons	Tray icons
+Troubleshoot	استكشاف الأخطاء وإصلاحها
+Try again	حاول مجدداً
+Try another word, or another tab	Try another word, or another tab
+Turn auto-hide off	Turn auto-hide off
+Turn auto-hide on	Turn auto-hide on
+Turn off an app's banners in Windows to see it only here	Turn off an app's banners in Windows to see it only here
+Turn on PixelPerch's taskbar to choose them here.	Turn on PixelPerch's taskbar to choose them here.
+Turn on location for desktop apps to see networks	Turn on location for desktop apps to see networks
+Turn on the color filter shortcut in Settings once	Turn on the color filter shortcut in Settings once
+Type your town to see it here	Type your town to see it here
+Typing	Typing
+Under the record: the apps' icons, without their names	Under the record: the apps' icons, without their names
+Under “Publish a calendar”, pick a calendar and “Can view all details”, then Publish.	Under “Publish a calendar”, pick a calendar and “Can view all details”, then Publish.
+Uninstall	إلغاء التثبيت
+Unknown title	Unknown title
+Unpin from Start	Unpin from Start
+Unpin from taskbar	Unpin from taskbar
+Unread badges	Unread badges
+Until {}	Until {}
+Untitled window	Untitled window
+Up to 8 calendars can be followed.	Up to 8 calendars can be followed.
+Update	تحديث
+Update ready	Update ready
+Updated	Updated
+Updates	التحديثات
+Updates come from the Microsoft Store	Updates come from the Microsoft Store
+Use PixelPerch's taskbar	Use PixelPerch's taskbar
+VPN	VPN
+Version {}	الإصدار {}
+View account	عرض الحساب
+View my benefits	View my benefits
+Violet	Violet
+Voice access	Voice access
+Volume	مستوى الصوت
+Volume mixer	Volume mixer
+Volume per app	Volume per app
+Volume with the wheel	Volume with the wheel
+Volume, Wi-Fi and more in one click	Volume, Wi-Fi and more in one click
+Wait for this one first	Wait for this one first
+Wallpaper	خلفية الشاشة
+Wallpapers	الخلفيات
+Weather	الطقس
+Website	موقع ويب
+Weekday	يوم الأسبوع
+What drops down from the island	What drops down from the island
+What the closed island shows	What the closed island shows
+What you copy, kept for later	What you copy, kept for later
+What you open here is kept for next time	What you open here is kept for next time
+What's new	What's new
+Whatever you start shows up here	Whatever you start shows up here
+When a network connects or disconnects	When a network connects or disconnects
+When nothing is playing	When nothing is playing
+When several apps have music, the island shows this one	When several apps have music, the island shows this one
+Where PixelPerch goes	Where PixelPerch goes
+Where things are kept, and the version	Where things are kept, and the version
+Whether a Chinese, Japanese or Korean keyboard types its own letters or English	Whether a Chinese, Japanese or Korean keyboard types its own letters or English
+Which assistants the AI tab shows	Which assistants the AI tab shows
+Which monitor shows the island	Which monitor shows the island
+Which one?	Which one?
+Which tabs the open island has, and their keys	Which tabs the open island has, and their keys
+While something plays	While something plays
+Wi-Fi	Wi-Fi
+Wi-Fi is off	Wi-Fi is off
+Wi-Fi or cable; a click shows how fast it is	Wi-Fi or cable; a click shows how fast it is
+Wider while music plays, with the title and artist beside the cover	Wider while music plays, with the title and artist beside the cover
+Widgets	الأدوات المصغّرة
+Windows	Windows
+Windows Security	أمان Windows
+Windows Update	Windows Update
+Windows accent colour	Windows accent colour
+Windows asks for your permission once	Windows asks for your permission once
+Windows asks once; PixelPerch then restarts	Windows asks once; PixelPerch then restarts
+Windows behind don't show through; music colours still do	Windows behind don't show through; music colours still do
+Windows blue	Windows blue
+Windows can't read that picture	Windows can't read that picture
+Windows couldn't join {}	Windows couldn't join {}
+Windows couldn't list Wi-Fi networks	Windows couldn't list Wi-Fi networks
+Windows couldn't switch the display mode	Windows couldn't switch the display mode
+Windows didn't allow it just now	Windows didn't allow it just now
+Windows didn't change the mobile hotspot	Windows didn't change the mobile hotspot
+Windows didn't take the certificate	Windows didn't take the certificate
+Windows didn't take the picture	Windows didn't take the picture
+Windows didn't turn {} on	Windows didn't turn {} on
+Windows features	Windows features
+Windows go under the dock	Windows go under the dock
+Windows has no support for this file's format	Windows has no support for this file's format
+Windows hasn't found your Bluetooth devices. If its own Bluetooth page keeps searching too, Windows can look for the problem.	Windows hasn't found your Bluetooth devices. If its own Bluetooth page keeps searching too, Windows can look for the problem.
+Windows kept {} on	Windows kept {} on
+Windows notifications in the island	Windows notifications in the island
+Windows refused the change	Windows refused the change
+Windows refused the change ({})	Windows refused the change ({})
+Windows tool	Windows tool
+Windows' folder wasn't found	Windows' folder wasn't found
+Windows' picture support is missing	Windows' picture support is missing
+Windows' search isn't running, so files are left out	Windows' search isn't running, so files are left out
+Wired	Wired
+With Auto-hide off: maximised windows fill the screen	With Auto-hide off: maximised windows fill the screen
+With Auto-hide on	With Auto-hide on
+With Auto-hide on: keep the dock out while an app has an unread notification or flashes	With Auto-hide on: keep the dock out while an app has an unread notification or flashes
+With more than one screen	With more than one screen
+With the Windows key too	With the Windows key too
+Without it, right-click the island for Settings and Quit	Without it, right-click the island for Settings and Quit
+Without it, the strip lights up only under the pointer	Without it, the strip lights up only under the pointer
+Working on it…	Working on it…
+Write something down…	Write something down…
+W{}	W{}
+Year	السنة
+Yesterday	أمس
+You're all caught up	You're all caught up
+Your calendars	Your calendars
+Your info	معلوماتك
+Your {} minute timer	Your {} minute timer
+Yours	Yours
+admin	admin
+min	min
+not on this PC yet	not on this PC yet
+now	now
+permission wasn't given	permission wasn't given
+there is no app to update	there is no app to update
+under 1 min	under 1 min
+{} PDFs	{} PDFs
+{} a day	{} a day
+{} bytes	{} bytes
+{} days ago	{} days ago
+{} documents	{} documents
+{} done	{} done
+{} events	{} events
+{} files saved	{} files saved
+{} free	{} free
+{} h	{} h
+{} h {} min	{} h {} min
+{} is out of range	{} is out of range
+{} is ready	{} is ready
+{} is taken by another app. Pick other keys in Settings.	{} is taken by another app. Pick other keys in Settings.
+{} min	{} min
+{} more, scroll here	{} more, scroll here
+{} on the shelf	{} on the shelf
+{} pictures	{} pictures
+{} presentations	{} presentations
+{} sound files	{} sound files
+{} spreadsheets	{} spreadsheets
+{} videos	{} videos
+{} — {} windows	{} — {} windows
+{}% less	{}% less
+{}% more	{}% more
+{}, feels like {}	{}, feels like {}
+{}: open the island and click Update	{}: open the island and click Update
+{}d	{}d
+{}h	{}h
+{}m	{}m
