@@ -252,7 +252,7 @@ impl Painter<'_> {
         *font.here.get_or_init(|| !crate::winver::as_10() && has_font(self.dwrite, font.name))
     }
 
-    /// `rtl` lays the text out right to left (Hebrew); `align` still means
+    /// `rtl` lays the text out right to left (Hebrew or Arabic); `align` still means
     /// the same side of `r`, so layouts made for English stay as they are.
     fn format(&self, size: f32, weight: u16, fam: Family, align: Align, single: bool, rtl: bool) -> Option<IDWriteTextFormat> {
         let lang = crate::i18n::current();
