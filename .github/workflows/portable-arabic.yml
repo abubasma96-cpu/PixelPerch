@@ -1,0 +1,62 @@
+name: Arabic portable build
+
+on:
+  push:
+    branches:
+      - localization/arabic
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  portable-x64:
+    name: Build portable x64 for Windows
+    runs-on: windows-latest
+    steps:
+      - name: Check out Arabic localization
+        uses: actions/checkout@v4
+        with:
+          ref: localization/arabic
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+
+      - name: Run tests
+        run: cargo test --quiet --target x86_64-pc-windows-msvc
+
+      - name: Build release executable
+        run: cargo build --release --target x86_64-pc-windows-msvc
+
+      - name: Prepare portable ZIP
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $source = 'target/x86_64-pc-windows-msvc/release/pixelperch.exe'
+          if (-not (Test-Path $source)) { throw "Build output not found: $source" }
+
+          # The portable app needs its own package identity for Windows notifications.
+          $latin = [Text.Encoding]::Latin1
+          $program = $latin.GetString([IO.File]::ReadAllBytes($source))
+          $identity = 'packageName="PixelPerch.SetupApp"'
+          if ([regex]::Matches($program, [regex]::Escape($identity)).Count -ne 1) {
+            throw 'Expected exactly one setup package identity in the executable.'
+          }
+
+          $folder = Join-Path $PWD 'portable/PixelPerch'
+          New-Item -ItemType Directory -Force $folder | Out-Null
+          [IO.File]::WriteAllBytes(
+            (Join-Path $folder 'pixelperch.exe'),
+            $latin.GetBytes($program.Replace($identity, 'packageName="PixelPerch.Personal"'))
+          )
+          Compress-Archive -Path (Join-Path $PWD 'portable/PixelPerch') -DestinationPath (Join-Path $PWD 'PixelPerch-portable-x64.zip') -Force
+
+      - name: Upload portable ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: PixelPerch-portable-x64
+          path: PixelPerch-portable-x64.zip
+          if-no-files-found: error
+          retention-days: 30
