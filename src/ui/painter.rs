@@ -709,7 +709,7 @@ fn turned_glyph(glyph: char) -> char {
 
 /// Whether `s` reads right to left: its first letter is Hebrew or Arabic, as
 /// HTML's `dir="auto"` decides, so a song title in English stays left to
-/// right. In Hebrew any Hebrew word does it, as in "182 GB פנויים".
+/// right. In Hebrew or Arabic, a word in that script does it, as in "182 GB פנויים" or "182 GB متاح".
 pub(crate) fn right_to_left(s: &str) -> bool {
     reads_rtl(s, matches!(crate::i18n::current(), Lang::He | Lang::Ar))
 }
