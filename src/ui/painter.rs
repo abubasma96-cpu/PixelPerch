@@ -714,9 +714,9 @@ pub(crate) fn right_to_left(s: &str) -> bool {
     reads_rtl(s, matches!(crate::i18n::current(), Lang::He | Lang::Ar))
 }
 
-fn reads_rtl(s: &str, hebrew: bool) -> bool {
+fn reads_rtl(s: &str, has_rtl_script: bool) -> bool {
     let rtl = |c: &char| matches!(c, '\u{0590}'..='\u{08FF}' | '\u{FB1D}'..='\u{FDFF}' | '\u{FE70}'..='\u{FEFF}');
-    s.chars().find(|c| c.is_alphabetic()).is_some_and(|c| rtl(&c)) || (hebrew && s.chars().any(|c| rtl(&c)))
+    s.chars().find(|c| c.is_alphabetic()).is_some_and(|c| rtl(&c)) || (has_rtl_script && s.chars().any(|c| rtl(&c)))
 }
 
 /// Draws without a window, for tests; a picture of it is kept in the folder
@@ -985,7 +985,7 @@ mod tests {
     }
 
     #[test]
-    fn hebrew_runs_right_to_left_and_the_rest_left_to_right() {
+    fn arabic_and_hebrew_runs_right_to_left_and_latin_runs_left_to_right() {
         assert!(right_to_left("מוזיקה"));
         assert!(right_to_left("+3 נוספים"));
         assert!(right_to_left("12:30 · היום"));
@@ -996,5 +996,12 @@ mod tests {
         assert!(!reads_rtl("182 GB פנויים", false));
         assert!(reads_rtl("182 GB פנויים", true));
         assert!(!reads_rtl("Wi-Fi", true));
+        assert!(reads_rtl("موسيقى", false));
+        assert!(reads_rtl("+3 إضافية", false));
+        assert!(reads_rtl("12:30 · اليوم", false));
+        assert!(!reads_rtl("Spotify — أغنية", false));
+        assert!(!reads_rtl("Wi-Fi", false));
+        assert!(!reads_rtl("42%", false));
+        assert!(reads_rtl("182 GB متاح", true));
     }
 }
