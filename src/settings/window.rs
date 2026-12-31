@@ -1702,7 +1702,7 @@ mod tests {
     #[ignore]
     fn picture_settings_languages() {
         use crate::i18n::{Lang, set};
-        for (lang, name) in [(Lang::Ja, "ja"), (Lang::Hi, "hi"), (Lang::De, "de"), (Lang::Ru, "ru"), (Lang::ZhCn, "zh"), (Lang::Ko, "ko"), (Lang::Es, "es"), (Lang::He, "he")] {
+        for (lang, name) in [(Lang::Ja, "ja"), (Lang::Hi, "hi"), (Lang::De, "de"), (Lang::Ru, "ru"), (Lang::ZhCn, "zh"), (Lang::Ko, "ko"), (Lang::Es, "es"), (Lang::He, "he"), (Lang::Ar, "ar")] {
             set(lang);
             drawn(&format!("settings-taskbar-{name}"), &view("Taskbar", Pointer::default()));
         }
@@ -1741,7 +1741,7 @@ mod tests {
     #[ignore = "pictures to look at"]
     fn picture_whats_new_light_and_hebrew() {
         use crate::i18n::{Lang, set};
-        for (lang, name) in [(Lang::En, "en"), (Lang::He, "he")] {
+        for (lang, name) in [(Lang::En, "en"), (Lang::He, "he"), (Lang::Ar, "ar")] {
             set(lang);
             for (theme, light) in [("dark", false), ("light", true)] {
                 widgets::set_light(light);
