@@ -387,6 +387,8 @@ mod tests {
         assert_eq!(from_locale("tr-TR"), Some(Lang::Tr));
         assert_eq!(from_locale("he-IL"), Some(Lang::He));
         assert_eq!(from_locale("iw-IL"), Some(Lang::He));
+        assert_eq!(from_locale("ar-SA"), Some(Lang::Ar));
+        assert_eq!(from_locale("ar"), Some(Lang::Ar));
         assert_eq!(from_locale("nl-NL"), None);
         assert_eq!(from_locale(""), None);
     }
@@ -404,6 +406,7 @@ mod tests {
         assert_eq!(resolve("vi", "en-US"), Lang::Vi);
         assert_eq!(resolve("system", "tr-TR"), Lang::Tr);
         assert_eq!(resolve("system", "he-IL"), Lang::He);
+        assert_eq!(resolve("system", "ar-SA"), Lang::Ar);
         assert_eq!(resolve("", "fr-FR"), Lang::Fr);
     }
 
