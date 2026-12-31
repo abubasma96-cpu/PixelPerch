@@ -105,7 +105,7 @@ from a test is not the app's: measure the installed one after real use.
 made with the old device is dead, so the app starts again by itself once there
 is one that works (#189).
 
-**Languages** (`i18n/`). English and 13 others. The English text is the key, and
+**Languages** (`i18n/`). English and 14 others, including Arabic. The English text is the key, and
 every word a user sees goes through `tr("...")` or `k!("...")` with a literal.
 `i18n/lang/<code>.txt` has one line per key, a tab between key and translation;
 `build.rs` packs the files with Windows' own compression. After changing a
