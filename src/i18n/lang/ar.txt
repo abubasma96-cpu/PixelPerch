@@ -211,7 +211,7 @@ Gap from top	المسافة من الأعلى
 General	عام
 Get LibreOffice	الحصول على LibreOffice
 Getting today's pictures…	جارٍ جلب صور اليوم…
-Ghibli	غيibli
+Ghibli	غيبلي
 GitHub couldn't be asked	تعذّر الاتصال بـ GitHub
 Glass	زجاجي
 Good afternoon, {}	مساء الخير، {}
