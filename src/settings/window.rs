@@ -1712,24 +1712,28 @@ mod tests {
     /// Run alone with NP_SHOTS set: it changes the app's language.
     #[test]
     #[ignore = "pictures to look at"]
-    fn picture_settings_hebrew() {
+    #[test]
+    #[ignore = "pictures to look at"]
+    fn picture_settings_rtl_languages() {
         use crate::i18n::{Lang, set};
-        set(Lang::He);
-        for (theme, light) in [("dark", false), ("light", true)] {
-            widgets::set_light(light);
-            for (title, name) in [("Appearance", "appearance"), ("General", "general")] {
-                let mut v = view(title, Pointer::default());
-                if light {
-                    v.cfg = config::parse("theme = \"light\"").expect("config");
+        for (lang, name) in [(Lang::He, "he"), (Lang::Ar, "ar")] {
+            set(lang);
+            for (theme, light) in [("dark", false), ("light", true)] {
+                widgets::set_light(light);
+                for (title, page) in [("Appearance", "appearance"), ("General", "general")] {
+                    let mut v = view(title, Pointer::default());
+                    if light {
+                        v.cfg = config::parse("theme = \"light\"").expect("config");
+                    }
+                    let mut hits = Vec::new();
+                    let accent = widgets::window_accent(v.cfg.active_theme().accent);
+                    crate::ui::painter::shot::take(&format!("settings-{name}-{theme}-{page}"), W as u32, H as u32, |p| {
+                        let t = Theme { text: ink(), subtext: faint(0x9E), accent, ..Theme::default() };
+                        let t: &'static Theme = Box::leak(Box::new(t));
+                        p.theme = t;
+                        v.draw(p, true, &mut hits);
+                    });
                 }
-                let mut hits = Vec::new();
-                let accent = widgets::window_accent(v.cfg.active_theme().accent);
-                crate::ui::painter::shot::take(&format!("settings-he-{theme}-{name}"), W as u32, H as u32, |p| {
-                    let t = Theme { text: ink(), subtext: faint(0x9E), accent, ..Theme::default() };
-                    let t: &'static Theme = Box::leak(Box::new(t));
-                    p.theme = t;
-                    v.draw(p, true, &mut hits);
-                });
             }
         }
         widgets::set_light(false);
@@ -1739,7 +1743,7 @@ mod tests {
     /// Run alone with NP_SHOTS set: it changes the app's language.
     #[test]
     #[ignore = "pictures to look at"]
-    fn picture_whats_new_light_and_hebrew() {
+    fn picture_whats_new_light_and_rtl() {
         use crate::i18n::{Lang, set};
         for (lang, name) in [(Lang::En, "en"), (Lang::He, "he"), (Lang::Ar, "ar")] {
             set(lang);
