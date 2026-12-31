@@ -1712,8 +1712,6 @@ mod tests {
     /// Run alone with NP_SHOTS set: it changes the app's language.
     #[test]
     #[ignore = "pictures to look at"]
-    #[test]
-    #[ignore = "pictures to look at"]
     fn picture_settings_rtl_languages() {
         use crate::i18n::{Lang, set};
         for (lang, name) in [(Lang::He, "he"), (Lang::Ar, "ar")] {
