@@ -187,7 +187,7 @@ pub fn current() -> Lang {
     Lang::from_u8(CURRENT.load(Ordering::Relaxed))
 }
 
-/// Whether the windows are laid out right to left, mirrored: in Hebrew.
+/// Whether windows and their layouts use right-to-left direction (Hebrew or Arabic).
 pub fn rtl() -> bool {
     matches!(current(), Lang::He | Lang::Ar)
 }
